@@ -1,0 +1,39 @@
+name: Daily free subscription refresh
+
+on:
+  schedule:
+    - cron: '0 2 * * *'   # 每天 UTC 02:00 = 北京时间 10:00
+  workflow_dispatch:      # 允许手动触发
+
+permissions:
+  contents: write
+
+jobs:
+  aggregate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Aggregate sources
+        run: node aggregate.mjs subscription.txt REPORT.md
+
+      - name: Show summary
+        run: |
+          echo "节点数: $(grep -c '://' subscription.txt || true)"
+          head -3 REPORT.md
+
+      - name: Commit & push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add subscription.txt REPORT.md
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore: refresh free subscription $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push
+          fi
