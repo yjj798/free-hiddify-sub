@@ -116,5 +116,5 @@ const final = unique.map((l, i) => {
 fs.writeFileSync(OUT, final.join('\n') + '\n');
 const now = new Date().toISOString();
 fs.writeFileSync(REPORT,
-`# 订阅聚合报告\n\n更新时间(UTC): ${now}\n\n共聚合 **${unique.length}** 个去重节点。\n\n| 来源 | 状态 | 链接数 |\n|---|---|---|\n${report.join('\n')}\n\n> 订阅地址: \`https://raw.githubusercontent.com/yjj798ai/free-hiddify-sub/main/subscription.txt\`\n> 节点来自公开免费源，质量参差、随时失效，仅个人合法使用。\n`);
+`# 订阅聚合报告\n\n更新时间(UTC): ${now}\n\n共聚合 **${unique.length}** 个去重节点。\n\n| 来源 | 状态 | 链接数 |\n|---|---|---|\n${report.join('\n')}\n\n> 订阅地址: \`https://raw.githubusercontent.com/yjj798/free-hiddify-sub/main/subscription.txt\`\n> 节点来自公开免费源，质量参差、随时失效，仅个人合法使用。\n`);
 console.log(`\nTOTAL ${all.length} -> UNIQUE ${unique.length} -> ${OUT}`);
