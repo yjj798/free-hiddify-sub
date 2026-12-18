@@ -1,6 +1,6 @@
 # 订阅聚合报告
 
-更新时间(UTC): 2026-12-18T09:34:11.280Z
+更新时间(UTC): 2026-12-18T09:35:23.919Z
 
 共聚合 **5729** 个去重节点。
 
@@ -14,5 +14,5 @@
 | wuqb-trojan | FAIL (HTTP 404) | 0 |
 | nicenvpn-yaml | OK | 2033 |
 
-> 订阅地址: `https://raw.githubusercontent.com/yjj798ai/free-hiddify-sub/main/subscription.txt`
+> 订阅地址: `https://raw.githubusercontent.com/yjj798/free-hiddify-sub/main/subscription.txt`
 > 节点来自公开免费源，质量参差、随时失效，仅个人合法使用。
