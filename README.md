@@ -5,7 +5,7 @@
 ## 订阅地址（Hiddify 里填这个）
 
 ```
-https://raw.githubusercontent.com/yjj798ai/free-hiddify-sub/main/subscription.txt
+https://raw.githubusercontent.com/yjj798/free-hiddify-sub/main/subscription.txt
 ```
 
 ## 使用方法
