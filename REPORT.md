@@ -1,17 +1,17 @@
 # 订阅聚合报告
 
-更新时间(UTC): 2026-12-19T07:16:18.968Z
+更新时间(UTC): 2026-12-20T07:25:11.856Z
 
-共聚合 **5833** 个去重节点。
+共聚合 **5843** 个去重节点。
 
 | 来源 | 状态 | 链接数 |
 |---|---|---|
 | openproxylist | OK | 150 |
-| barry-vless | OK | 5154 |
-| barry-trojan | OK | 256 |
-| barry-ss | OK | 2173 |
-| wuqb-vless | OK | 125 |
-| wuqb-trojan | OK | 1 |
+| barry-vless | OK | 5282 |
+| barry-trojan | OK | 263 |
+| barry-ss | OK | 2294 |
+| wuqb-vless | OK | 99 |
+| wuqb-trojan | FAIL (HTTP 404) | 0 |
 | nicenvpn-yaml | OK | 2033 |
 
 > 订阅地址: `https://raw.githubusercontent.com/yjj798/free-hiddify-sub/main/subscription.txt`
