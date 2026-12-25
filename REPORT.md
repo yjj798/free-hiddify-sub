@@ -1,14 +1,14 @@
 # 订阅聚合报告
 
-更新时间(UTC): 2026-12-24T08:05:17.677Z
+更新时间(UTC): 2026-12-25T08:23:58.654Z
 
-共聚合 **5589** 个去重节点。
+共聚合 **5621** 个去重节点。
 
 | 来源 | 状态 | 链接数 |
 |---|---|---|
 | openproxylist | OK | 150 |
-| barry-vless | OK | 4590 |
-| barry-trojan | OK | 295 |
+| barry-vless | OK | 4673 |
+| barry-trojan | OK | 279 |
 | barry-ss | OK | 2329 |
 | wuqb-vless | OK | 70 |
 | wuqb-trojan | FAIL (HTTP 404) | 0 |
